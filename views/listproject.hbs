@@ -1,0 +1,38 @@
+
+{{!< layouts/main }}
+
+<div class="container my-4">
+    
+  <h1 class="mb-4">Daftar Project</h1>
+
+  <!-- Filter Teknologi -->
+<div class="mb-3 w-50">
+  <label for="techFilter" class="form-label">Filter by Technology:</label>
+  <select id="techFilter" class="form-select">
+    <option value="">-- Semua --</option>
+    <option value="React Js">React Js</option>
+    <option value="Next Js">Next Js</option>
+    <option value="Node Js">Node Js</option>
+    <option value="TypeScript">TypeScript</option>
+  </select>
+</div>
+
+<!-- Sort Project -->
+<div class="mb-3 w-50">
+  <label for="sortBy" class="form-label">Urutkan:</label>
+  <select id="sortBy" class="form-select">
+    <option value="newest">Terbaru</option>
+    <option value="oldest">Terlama</option>
+    <option value="longest">Durasi Terpanjang</option>
+    <option value="shortest">Durasi Terpendek</option>
+  </select>
+</div>
+
+
+  <!-- Daftar Project -->
+  <div id="projectList" class="row"></div>
+</div>
+
+<!-- <script src="listproject.js"></script> -->
+<script src="/public/js/listproject.js"></script>
+<script src="/public/js/script.js"></script>

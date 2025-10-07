@@ -1,0 +1,33 @@
+{{!< layouts/main }}
+
+<div class="container py-5">
+    <h2 id="project-title" class="text-center fw-bold mb-5"></h2>
+
+    <div class="row">
+      <!-- Gambar -->
+      <div class="col-md-6 mb-4">
+        <img id="project-image" src="" alt="Project Image" class="img-fluid rounded shadow-sm">
+      </div>
+
+      <!-- Detail -->
+      <div class="col-md-6">
+        <h5 class="fw-bold">Duration</h5>
+        <p><i class="bi bi-calendar-event"></i> <span id="project-date"></span></p>
+        <p><i class="bi bi-clock-history"></i> <span id="project-duration"></span></p>
+
+        <h5 class="fw-bold mt-4">Technologies</h5>
+        <p id="project-tech"></p>
+      </div>
+    </div>
+
+    <!-- Deskripsi panjang -->
+    <div class="row mt-4">
+      <div class="col">
+        <p class="text-muted" id="project-detail"></p>
+
+       <a href="listproject.html" class="btn btn-dark">Back</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="detail.js"></script>

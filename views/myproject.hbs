@@ -1,0 +1,57 @@
+<!-- FORM TAMBAH PROJECT -->
+  <section class="form-section">
+    <h2 class="text-center my-4">ADD MY PROJECT</h2>
+    <div class="container">
+      <form id="projectForm">
+        <div class="mb-3">
+          <label class="form-label">Project Name</label>
+          <input type="text" id="projectName" class="form-control" required>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col">
+            <label class="form-label">Start Date</label>
+            <input type="date" id="startDate" class="form-control">
+          </div>
+          <div class="col">
+            <label class="form-label">End Date</label>
+            <input type="date" id="endDate" class="form-control">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Description</label>
+          <textarea id="description" class="form-control"></textarea>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Technologies</label><br>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" value="Node Js" name="tech">
+            <label class="form-check-label">Node Js</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" value="React Js" name="tech">
+            <label class="form-check-label">React Js</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" value="Next Js" name="tech">
+            <label class="form-check-label">Next Js</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" value="TypeScript" name="tech">
+            <label class="form-check-label">TypeScript</label>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Upload Image</label>
+          <input type="file" id="imageUpload" class="form-control" accept="image/*">
+        </div>
+
+        <button type="submit" class="btn btn-dark">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="/public/js/script.js"></script>

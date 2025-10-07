@@ -1,0 +1,60 @@
+/* ====== GLOBAL ====== */
+body {
+  background-color: #f5f6f7;
+  font-family: Arial, sans-serif;
+}
+
+/* ====== FORM SECTION ====== */
+.form-section {
+  background: #e9ecef;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+  border-radius: 8px;
+}
+
+.form-section h2 {
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* ====== PROJECT SECTION ====== */
+.project-section h2 {
+  font-weight: bold;
+}
+
+/* ====== CARD STYLE ====== */
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  object-fit: cover;
+  height: 180px;
+}
+
+/* tombol di card */
+.card .btn {
+  font-size: 14px;
+  padding: 6px 12px;
+}
+
+/* ====== DETAIL PAGE ====== */
+.detail-section h2 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.detail-section img {
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}
